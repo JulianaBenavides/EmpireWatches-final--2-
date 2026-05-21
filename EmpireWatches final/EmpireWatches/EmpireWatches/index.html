@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Empire Watches</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Empire Watches</title>
+    
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+        <!-- IMPORTAR LA FUENTE -->
+        <link href="https://fonts.googleapis.com/css2?family=Baskervville:wght@400;500&display=swap" rel="stylesheet">
+    
+        <style>
+            /* FUENTE PARA TODA LA PÁGINA */
+            body {
+                background: url("img/Fondo pagina.jpg") no-repeat center center fixed;
+                background-size: cover;
+                font-family: "Baskervville", serif;
+            }
+    
+            .hero {
+                background: url('img/Relojes portada.jpg') center/contain no-repeat;
+                background-color: black;
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #fae6b3;
+                text-shadow: 2px 2px 4px black;
+            }
+        </style>
+    </head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <img src="img/logo grande.jpg" alt="Empire Watches" 
+        width="45" height="45" 
+        style="object-fit: cover; margin-right: 10px;"> 
+  
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="hombre.html">Relojes De Hombre</a></li>
+          <li class="nav-item"><a class="nav-link" href="mujer.html">Relojes De Mujer</a></li>
+          <li class="nav-item"><a class="nav-link" href="digitales.html">Relojes Digitales</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold">Empire Watches</h1>
+    </div>
+</section>
+
+<!-- CATEGORÍAS -->
+<section id="categorias" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5" style="color: #fae6b3;">Categorías</h2>
+
+        <div class="row g-4">
+
+            <!-- Digitales -->
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/relojes digitales.jpg" class="card-img-top" alt="Digital">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Relojes Digitales</h5>
+                        <p class="card-text">Tecnología moderna, precisión y funcionalidad en diseños innovadores.</p>
+                        <a href="digitales.html" class="btn btn-dark">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hombres -->
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/relojes hombre.jpg" class="card-img-top" alt="Hombres">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Relojes para Hombre</h5>
+                        <p class="card-text">Elegancia y carácter en cada diseño pensado para él.</p>
+                        <a href="hombre.html" class="btn btn-dark">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mujeres -->
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <img src="img/relojes dama .jpg" class="card-img-top" alt="Mujeres">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Relojes para Mujer</h5>
+                        <p class="card-text">Diseños delicados y modernos que destacan su estilo único.</p>
+                        <a href="mujer.html" class="btn btn-dark">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- QUIÉNES SOMOS -->
+<section id="quienes" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4"  style="color: #fae6b3;">¿Quiénes Somos?</h2>
+        <p class="text-center fs-5"  style="color: #fae6b3;">
+            En Empire Watches nos apasiona la relojeria de alta calidad. Somos una empresa comprometida con la honestidad, la excelencia y el amor por nuestro oficio.       
+            Cada pieza que ofrecemos ha sido seleccionada con cuidado y dedicación, pensando en brindarle a nuestros clientes la mejor experiencia, confianza absoluta
+            y productos que reflejan elegancia, estilo y precisión. Creemos en el valor del tiempo y en la importancia de acompañarlo con un reloj que inspire,
+            que perdure y hable por si mismo. 
+        </p>
+    </div>
+</section>
+
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5" style="color: #fae6b3;">Testimonios</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                 <img src="img/Testimonio Maria S.jpg" 
+                         class="mx-auto mb-3"
+                         width="230" height="230"
+                         style="object-fit: cover; border-radius: 12px;">   
+                    <p>"Relojes de excelente calidad y muy elegantes. Superó mis expectativas."</p>
+                    <h6 class="text-end">— María S.</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                    <img src="img/Testimonio Carlos J.jpg" 
+                         class="mx-auto mb-3"
+                         width="230" height="230"
+                         style="object-fit: cover; border-radius: 12px;">  
+                    <p>"Muy buen servicio y entrega rápida. El reloj se ve increíble."</p>
+                    <h6 class="text-end">— Carlos J.</h6>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 shadow">
+                    <img src="img/Testimonio Daniel G.jpg" 
+                         class="mx-auto mb-3"
+                         width="230" height="230"
+                         style="object-fit: cover; border-radius: 12px;"> 
+                    <p>"Definitivamente compraré otra vez. Diseño impecable."</p>
+                    <h6 class="text-end">— Daniel G.</h6>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-5" style="background: url('img/fondo_footer.jpg') center/cover no-repeat; color: white;">
+    <div class="container d-flex flex-column align-items-center text-center">
+
+        <!-- LOGO -->
+        <img src="img/Logotipo-removebg-preview.png" alt="Empire Watches" width="200" class="mb-3">
+
+        <!-- TEXTO -->
+        <h3 class="mb-3"  style="color: #fae6b3;">¡Síguenos!</h3>
+
+        <!-- ICONOS DE REDES SOCIALES -->
+        <div class="d-flex gap-4 mb-4">
+
+            <!-- Facebook -->
+            <a href="https://facebook.com" target="_blank">
+                <img src="img/facebook-removebg-preview.png" width="40">
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://instagram.com" target="_blank">
+                <img src="img/instagran-removebg-preview.png" width="40">
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://tiktok.com" target="_blank">
+                <img src="img/tik tok.png" width="40">
+            </a>
+
+        </div>
+
+        <!-- DERECHOS -->
+        <p class="mt-3" style="font-size: 14px;">Todos los derechos reservados 2025</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
